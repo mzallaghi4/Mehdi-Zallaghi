@@ -1,0 +1,13 @@
+---
+layout: default
+math: true
+---
+<article class="page note">
+  <p class="back"><a href="{{ '/notes/' | relative_url }}">&larr; All notes</a></p>
+  <h1>{{ page.title }}</h1>
+  <p class="entry-meta">
+    {%- if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% endif -%}
+    {%- if page.tags and page.tags.size > 0 %} · {{ page.tags | join: ", " }}{% endif -%}
+  </p>
+  {{ content }}
+</article>

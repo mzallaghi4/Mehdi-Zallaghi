@@ -1,0 +1,8 @@
+# Add entries below, replacing the empty list "[]". Example (copy, remove the leading "# ", and fill in):
+#
+# - course: "Course name"
+#   institution: "Institution"
+#   role: "Lecturer"             # e.g. Lecturer, Teaching Assistant
+#   term: "Winter 2026/27"
+#   materials: "https://..."     # optional
+[]

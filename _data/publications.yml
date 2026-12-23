@@ -1,0 +1,12 @@
+# Add entries below, replacing the empty list "[]". Example (copy, remove the leading "# ", and fill in):
+#
+# - title: "Title of the paper"
+#   authors: "Author One, Author Two"
+#   year: 2026
+#   venue: "Journal or conference name"
+#   status: peer-reviewed        # peer-reviewed | preprint | accepted | in-preparation
+#   doi: "10.xxxx/xxxxx"          # optional (DOI only, not a full URL)
+#   paper: "https://..."          # optional (URL, or /assets/papers/file.pdf)
+#   code: "https://github.com/..."# optional
+#   bibtex: "/assets/bibtex/key.bib" # optional
+[]

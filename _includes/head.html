@@ -1,0 +1,9 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- assign page_title = site.title -%}
+{%- if page.title and page.url != "/" -%}{%- assign page_title = page.title | append: " · " | append: site.title -%}{%- endif -%}
+{%- assign page_desc = page.description | default: site.description -%}
+<title>{{ page_title | escape }}</title>
+<meta name="description" content="{{ page_desc | strip_html | escape }}">
+<meta name="author" content="{{ site.title | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">

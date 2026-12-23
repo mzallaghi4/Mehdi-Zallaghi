@@ -1,29 +1,66 @@
-# Mehdi Zallaghi | Applied mathematics and quantitative finance
+# Mehdi — academic website
 
-Open `docs/index.html` to preview the site. All assets are local, including the fonts, graphic, portrait, one-page CV and thesis slides. No installation, build process or API key is required. The clipboard shortcut works best on HTTPS.
+A multi-page Jekyll site for GitHub Pages (Markdown, Liquid, plain CSS; no extra plugins). Optional fields that are left blank are not rendered.
 
-## Review before publication
+## 1. Edit the basics
 
-- Check the CV against your own records, especially job titles and employment dates. The PhD is included without an inferred graduation year or awarding institution. The website avoids claiming a current employer or city.
-- Confirm that the public email, portrait and original Google Scholar identifier are still appropriate.
-- The finance manuscript is identified separately from the peer-reviewed journal articles. The two-asset example uses hypothetical data throughout.
+- Site title, tagline, description, email, and profile links: `_config.yml` (`title`, `tagline`, `description`, `contact.email`, `profiles`).
+- Navigation labels and order: `_data/navigation.yml`.
+- Biography: `about.md`. Research text: `research.md`. CV summary: `cv.md`. Home text: `index.md`.
+- Contact: set `contact.email` and add URLs under `profiles` in `_config.yml`. Blank entries are hidden.
 
-## Publish at mzallaghi4.github.io
+## 2. Add content
 
-1. Preserve the current publishing branch and note the Pages settings in the existing `mzallaghi4.github.io` repository. A separate branch for the redesign keeps rollback simple.
-2. On the new branch, add the enclosed `docs` folder at the repository root, including its empty `.nojekyll` file. Review any existing `docs` content and preserve any legacy files that must stay accessible. Commit the changes.
-3. In repository **Settings → Pages**, choose **Deploy from a branch**. Select the new branch, choose **/docs** as the folder, and save. This changes the public website. If the repository uses a custom Pages workflow, review it first to avoid competing deployments.
-4. After the deployment succeeds, check the homepage, CV, social profiles, manuscript, projects and email link. To roll back, restore the original publishing configuration.
+**Publication.** Open `_data/publications.yml`, replace `[]` with entries:
 
-See [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). The ZIP itself is for transferring the files. Publish the extracted site.
+```yaml
+- title: "Title"
+  authors: "A. Author, B. Author"
+  year: 2026
+  venue: "Journal or conference"
+  status: peer-reviewed     # peer-reviewed | preprint | accepted | in-preparation
+  doi: "10.xxxx/xxxxx"      # optional, DOI only
+  paper: "https://..."      # optional; URL or /assets/papers/file.pdf
+  code: "https://github.com/..."   # optional
+  bibtex: "/assets/bibtex/key.bib" # optional
+```
 
-## Maintenance
+Entries are sorted newest first by `year`.
 
-- Edit the text, links, metadata and publication entries in `docs/index.html`. Update the Person structured data when changing identity or profile links.
-- Replace `docs/Mehdi-Zallaghi-CV.pdf` under the same name to update both CV links. The original thesis deck is in `docs/files`.
-- `styles.css` controls colors, typography, layout and responsive behavior. Font licenses are included under `docs/assets/fonts`.
-- `main.js` controls the mobile menu, section highlighting, teaching details and clipboard fallback. `surface.js` draws a decorative mathematical surface, respects reduced motion and suspends animation offscreen.
-- `portfolio.js` implements two-asset mean–variance analysis, with assumed annual returns of 10% and 4% and volatilities of 18% and 8%. When changing the inputs, update the plot limits, endpoint positions and explanatory copy as well.
-- The main legacy paths for publications, portfolio, talks, teaching and CV redirect to the relevant new sections. This package does not contain a full archival copy of the old Jekyll site, individual legacy posts or other GitHub projects.
+**Teaching.** Same pattern in `_data/teaching.yml` (`course`, `institution`, `role`, `term`, optional `materials`).
 
-The portrait and thesis slides come from the original personal website. The research and project entries link to their source records.
+**Technical note.** Copy `_notes/example-note.md` to a new file such as `_notes/my-note.md`, change the front matter, and remove `published: false`. Write math with double dollar signs: `$$ ... $$` inside a sentence for inline math, or on separate lines for display math (kramdown converts these for MathJax). MathJax loads only on note pages (or any page with `math: true` in its front matter).
+
+**Profile photo.** Put the image at `assets/img/profile.jpg` (or change `profile.photo`) and set `profile.photo_enabled: true`.
+
+**PDF CV.** Put the file at `assets/cv/cv.pdf` and set `cv.pdf_enabled: true`.
+
+## 3. Preview locally
+
+```bash
+bundle install
+bundle exec jekyll serve
+```
+
+Open http://127.0.0.1:4000 (include your `baseurl` if you set one).
+
+## 4. Set `url` and `baseurl`
+
+- User site (repository named `USERNAME.github.io`): `url: "https://USERNAME.github.io"`, `baseurl: ""`.
+- Project site (repository `REPOSITORY`): `url: "https://USERNAME.github.io"`, `baseurl: "/REPOSITORY"`.
+
+All internal links use `relative_url`, so they follow `baseurl`.
+
+## 5. Publish
+
+1. Push the repository contents (root of the `main` branch) to GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
+4. Wait for the build to finish and open the published URL.
+
+## 6. Check the deployed site
+
+- Every menu item opens a page and the current page is highlighted.
+- Styles load on all pages, including `/404.html` for a wrong address.
+- On a published note, equations render (not raw `$$`) and wide equations scroll on a phone-width window.
+- Optional links (email, profiles, CV PDF, photo, publication DOI/code/BibTeX) appear only when filled in and open correctly.

@@ -1,0 +1,21 @@
+{%- assign p = include.pub -%}
+<li class="entry">
+  <p class="entry-title">{{ p.title }}</p>
+  {%- if p.authors %}<p class="entry-authors">{{ p.authors }}</p>{% endif %}
+  <p class="entry-meta">
+    {%- if p.venue %}<em>{{ p.venue }}</em>{% endif -%}
+    {%- if p.venue and p.year %}, {% endif -%}
+    {%- if p.year %}{{ p.year }}{% endif -%}
+    {%- if p.status %} <span class="badge badge-{{ p.status | slugify }}">{% case p.status %}{% when "peer-reviewed" %}Peer-reviewed{% when "preprint" %}Preprint{% when "accepted" %}Accepted{% when "in-preparation" %}In preparation{% else %}{{ p.status }}{% endcase %}</span>{% endif -%}
+  </p>
+  {%- assign has_links = false -%}
+  {%- if p.doi != blank or p.paper != blank or p.code != blank or p.bibtex != blank -%}{%- assign has_links = true -%}{%- endif -%}
+  {%- if has_links %}
+  <p class="entry-links">
+    {%- if p.doi != blank %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
+    {%- if p.paper != blank %}<a href="{% if p.paper contains '://' %}{{ p.paper }}{% else %}{{ p.paper | relative_url }}{% endif %}">Paper</a>{% endif -%}
+    {%- if p.code != blank %}<a href="{% if p.code contains '://' %}{{ p.code }}{% else %}{{ p.code | relative_url }}{% endif %}">Code</a>{% endif -%}
+    {%- if p.bibtex != blank %}<a href="{% if p.bibtex contains '://' %}{{ p.bibtex }}{% else %}{{ p.bibtex | relative_url }}{% endif %}">BibTeX</a>{% endif -%}
+  </p>
+  {%- endif %}
+</li>

@@ -1,0 +1,54 @@
+# ---- Site settings (edit these) ----
+title: Mehdi
+tagline: "Applied Mathematics · Optimization · Machine Learning · Quantitative Finance"
+description: "Personal academic website of Mehdi, PhD in Applied Mathematics: research in optimization, machine learning, and quantitative finance."
+
+# User site (USERNAME.github.io):      url: "https://USERNAME.github.io"   baseurl: ""
+# Project site (…/REPOSITORY/):        url: "https://USERNAME.github.io"   baseurl: "/REPOSITORY"
+url: ""
+baseurl: ""
+
+# ---- Profile ----
+profile:
+  photo_enabled: false            # set true after adding the image file
+  photo: /assets/img/profile.jpg
+  photo_alt: "Portrait of Mehdi"
+
+# ---- Contact (leave blank to hide) ----
+contact:
+  email: ""
+
+# Researcher profiles: entries with a blank url are not shown.
+profiles:
+  - name: Google Scholar
+    url: ""
+  - name: ORCID
+    url: ""
+  - name: GitHub
+    url: ""
+  - name: LinkedIn
+    url: ""
+  - name: ResearchGate
+    url: ""
+
+# ---- CV ----
+cv:
+  pdf_enabled: false              # set true after adding the PDF
+  pdf: /assets/cv/cv.pdf
+
+# ---- Build ----
+markdown: kramdown
+kramdown:
+  math_engine: null               # leave $$...$$ for MathJax to render
+  input: GFM
+  syntax_highlighter: rouge
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+defaults:
+  - scope: {path: "", type: "notes"}
+    values: {layout: note, math: true}
+  - scope: {path: ""}
+    values: {layout: page}
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules, .gitignore]
