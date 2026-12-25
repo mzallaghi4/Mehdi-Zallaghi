@@ -1,66 +1,49 @@
-# Mehdi — academic website
+# Mehdi Zallaghi - Quant Researcher 
+**PhD in Applied Mathematics | Quantitative Researcher | Financial Mathematics**
 
-A multi-page Jekyll site for GitHub Pages (Markdown, Liquid, plain CSS; no extra plugins). Optional fields that are left blank are not rendered.
+![Quant Researcher](https://img.shields.io/badge/Quant-Researcher-2c3e50?style=for-the-badge&logo=mathpix)
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![QuantLib](https://img.shields.io/badge/QuantLib-1.28-000000?style=for-the-badge)
+![GitHub](https://img.shields.io/github/last-commit/ali-quant-researcher/ali-quant-researcher?style=for-the-badge)
 
-## 1. Edit the basics
+---
+## ** About Me**
+I specialize in **quantitative modeling for financial markets**, bridging **stochastic calculus**, **machine learning**, and **algorithmic trading**. My work focuses on:
+- **Option pricing** (BSM, Heston, local volatility).
+- **Machine learning for finance** (RL, NLP, alternative data).
+- **Algorithmic trading** (statistical arbitrage, market-making).
+- **Risk modeling** (CCAR, XVA, regulatory compliance).
 
-- Site title, tagline, description, email, and profile links: `_config.yml` (`title`, `tagline`, `description`, `contact.email`, `profiles`).
-- Navigation labels and order: `_data/navigation.yml`.
-- Biography: `about.md`. Research text: `research.md`. CV summary: `cv.md`. Home text: `index.md`.
-- Contact: set `contact.email` and add URLs under `profiles` in `_config.yml`. Blank entries are hidden.
+**Currently seeking**: Quantitative Researcher roles at hedge funds, investment banks, and fintech firms.
 
-## 2. Add content
+---
+## ** Technical Skills**
+| **Category**       | **Skills**                                                                 |
+|--------------------|---------------------------------------------------------------------------|
+| **Programming**    | Python (NumPy, PyTorch, Pandas), R, SQL (PostgreSQL, BigQuery)    |
+| **Quant Methods**  | Stochastic Calculus, PDEs, Monte Carlo, Time Series (ARIMA, GARCH)         |
+| **ML/AI**          | Reinforcement Learning, NLP, Gradient Boosting (XGBoost, LightGBM)         |
+| **Tools**          | QuantLib, MATLAB, Bloomberg API, Git, Docker, AWS/GCP                     |
+| **Trading**        | Statistical Arbitrage, Market-Making, Low-Latency Systems                  |
 
-**Publication.** Open `_data/publications.yml`, replace `[]` with entries:
+---
 
-```yaml
-- title: "Title"
-  authors: "A. Author, B. Author"
-  year: 2026
-  venue: "Journal or conference"
-  status: peer-reviewed     # peer-reviewed | preprint | accepted | in-preparation
-  doi: "10.xxxx/xxxxx"      # optional, DOI only
-  paper: "https://..."      # optional; URL or /assets/papers/file.pdf
-  code: "https://github.com/..."   # optional
-  bibtex: "/assets/bibtex/key.bib" # optional
-```
 
-Entries are sorted newest first by `year`.
+---
+## ** Key Projects**
 
-**Teaching.** Same pattern in `_data/teaching.yml` (`course`, `institution`, `role`, `term`, optional `materials`).
 
-**Technical note.** Copy `_notes/example-note.md` to a new file such as `_notes/my-note.md`, change the front matter, and remove `published: false`. Write math with double dollar signs: `$$ ... $$` inside a sentence for inline math, or on separate lines for display math (kramdown converts these for MathJax). MathJax loads only on note pages (or any page with `math: true` in its front matter).
 
-**Profile photo.** Put the image at `assets/img/profile.jpg` (or change `profile.photo`) and set `profile.photo_enabled: true`.
+---
+## ** Publications & Research**
 
-**PDF CV.** Put the file at `assets/cv/cv.pdf` and set `cv.pdf_enabled: true`.
 
-## 3. Preview locally
 
-```bash
-bundle install
-bundle exec jekyll serve
-```
+---
+## ** Contact & Collaboration**
+- **LinkedIn**: [linkedin.com/in/ali-quant](https://linkedin.com/in/ali-quant)
+- **Email**: mmzallaghi@gmail.com
+- **GitHub**: [github.com/ali-quant-researcher](https://github.com/ali-quant-researcher)
+- **Calendly**: [Schedule a call](https://calendly.com/ali-quant/30min)
 
-Open http://127.0.0.1:4000 (include your `baseurl` if you set one).
 
-## 4. Set `url` and `baseurl`
-
-- User site (repository named `USERNAME.github.io`): `url: "https://USERNAME.github.io"`, `baseurl: ""`.
-- Project site (repository `REPOSITORY`): `url: "https://USERNAME.github.io"`, `baseurl: "/REPOSITORY"`.
-
-All internal links use `relative_url`, so they follow `baseurl`.
-
-## 5. Publish
-
-1. Push the repository contents (root of the `main` branch) to GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
-4. Wait for the build to finish and open the published URL.
-
-## 6. Check the deployed site
-
-- Every menu item opens a page and the current page is highlighted.
-- Styles load on all pages, including `/404.html` for a wrong address.
-- On a published note, equations render (not raw `$$`) and wide equations scroll on a phone-width window.
-- Optional links (email, profiles, CV PDF, photo, publication DOI/code/BibTeX) appear only when filled in and open correctly.
