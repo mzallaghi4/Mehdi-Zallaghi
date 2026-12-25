@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali | Quantitative Researcher</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #1a237e; --secondary: #3f37c9; --light: #f8f9fa; --dark: #343a40; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header { background: var(--primary); color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .nav-links { display: flex; gap: 1.5rem; }
+        .nav-links a { color: white; text-decoration: none; transition: opacity 0.3s; }
+        .nav-links a:hover { opacity: 0.8; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/quant-bg.jpg'); background-size: cover; min-height: 70vh; display: flex; align-items: center; color: white; padding: 2rem 0; }
+        .hero-content { max-width: 600px; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; }
+        .btn { display: inline-block; padding: 0.8rem 1.5rem; background: var(--secondary); color: white; text-decoration: none; border-radius: 5px; transition: background 0.3s; }
+        .btn:hover { background: #2c2a8a; }
+        .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0; }
+        .skill-card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .skill-card h3 { color: var(--primary); margin-bottom: 1rem; }
+        .projects { padding: 3rem 0; }
+        .project { display: flex; gap: 1.5rem; margin-bottom: 2rem; align-items: center; }
+        .project img { width: 200px; height: 150px; object-fit: cover; border-radius: 8px; }
+        .project-info { flex: 1; }
+        .project h3 { color: var(--primary); margin-bottom: 0.5rem; }
+        .contact { text-align: center; padding: 3rem 0; background: var(--light); }
+        .contact h2 { margin-bottom: 1rem; }
+        .social-links { display: flex; justify-content: center; gap: 1rem; margin-top: 1rem; }
+        .social-links a { color: var(--primary); font-size: 1.5rem; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 1rem 0; }
+        @media (max-width: 768px) { .nav-links { display: none; } .hero { text-align: center; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Ali <span style="font-size: 0.8rem;">Quant Researcher</span></div>
+                <div class="nav-links">
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                    <a href="assets/pdf/Ali_Quant_CV.pdf" class="btn">Download CV</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Quantitative Researcher | Financial Mathematics</h1>
+                <p>PhD in Applied Mathematics | Stochastic Models | Machine Learning | Algorithmic Trading</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>Core Quantitative Skills</h2>
+        <div class="skills">
+            <div class="skill-card">
+                <h3>Stochastic Calculus</h3>
+                <p>BSM, Heston, Local Volatility, SDEs, Itô's Lemma</p>
+            </div>
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <p>Reinforcement Learning, NLP, Gradient Boosting, PyTorch</p>
+            </div>
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>C++17, Python, R, SQL, QuantLib</p>
+            </div>
+            <div class="skill-card">
+                <h3>Algorithmic Trading</h3>
+                <p>Statistical Arbitrage, Market Making, Low-Latency Systems</p>
+            </div>
+            <div class="skill-card">
+                <h3>Risk Modeling</h3>
+                <p>CCAR, XVA, Stress Testing, Regulatory Compliance</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Quantitative Projects</h2>
+        <div class="project">
+            <img src="assets/images/monte_carlo.png" alt="Monte Carlo">
+            <div class="project-info">
+                <h3>Monte Carlo Option Pricing in C++</h3>
+                <p>High-performance implementation with variance reduction techniques (10x speedup vs Python)</p>
+                <a href="projects/monte_carlo/" class="btn">View Code</a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="assets/images/ml_credit_risk.png" alt="ML Credit Risk">
+            <div class="project-info">
+                <h3>Machine Learning for CDS Spreads</h3>
+                <p>XGBoost/LightGBM models achieving 92% accuracy on out-of-sample data</p>
+                <a href="projects/ml_credit_risk/" class="btn">View Notebook</a>
+            </div>
+        </div>
+        <div class="project">
+            <img src="assets/images/stat_arb.png" alt="Statistical Arbitrage">
+            <div class="project-info">
+                <h3>Pairs Trading Strategy</h3>
+                <p>Backtested mean-reversion with transaction cost modeling (Sharpe: 1.8)</p>
+                <a href="projects/stat_arb/" class="btn">View Strategy</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Currently seeking Quantitative Researcher roles at hedge funds and investment banks</p>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/ali-quant" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:ali.quant.researcher@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/ali-quant-researcher" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <p>For job inquiries: <strong>ali.quant.researcher@gmail.com</strong></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Ali Quant Researcher | PhD in Applied Mathematics</p>
+        </div>
+    </footer>
+</body>
+</html>
